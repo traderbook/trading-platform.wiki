@@ -2,6 +2,8 @@
 
 ## Main menu
 
+Permet à l'utilisateur d'accéder au différents options et fonctionnalités de l'application
+
 ## Instruments & Accounts
 
 ## Graphics
