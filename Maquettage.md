@@ -6,8 +6,16 @@ Permet à l'utilisateur d'accéder au différents options et fonctionnalités de
 
 ## Instruments & Accounts
 
+Permet à l'utilisateur de gérer les instruments financier et comptes de trading
+
 ## Graphics
+
+Permet à l'utilisateur de d'accéder aux graphiques pour faire des analyses techniques
 
 ## Trading analysis
 
+Permet à l'utilisateur d'accéder à la gestion des ordres et des historiques
+
 ## Status bar
+
+Permet d'informer l'utilisateur (aide au passage de la souris sur les options) et de connaître le status de connexion de la plate forme de trading 
