@@ -1,1 +1,3 @@
 Welcome to the trading-platform wiki!
+
+![](https://github.com/traderbook/docs/blob/master/images/Trading%20platform%20-%20Zoning.png)
