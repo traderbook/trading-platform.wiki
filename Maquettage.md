@@ -21,3 +21,6 @@ Permet à l'utilisateur d'accéder à la gestion des ordres et des historiques
 Permet d'informer l'utilisateur (aide au passage de la souris sur les options) et de connaître le status de connexion de la plate forme de trading.
 
 ![](https://github.com/traderbook/docs/blob/master/images/Statusbar.png)
+
+* La partie de gauche donne de l'information au passage de la souris sur les différents éléments graphiques de l'interface graphique
+* La partie de droite informe de l'état de connexion de la plate forme
