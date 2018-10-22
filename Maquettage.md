@@ -18,4 +18,6 @@ Permet à l'utilisateur d'accéder à la gestion des ordres et des historiques
 
 ## Status bar
 
-Permet d'informer l'utilisateur (aide au passage de la souris sur les options) et de connaître le status de connexion de la plate forme de trading 
+Permet d'informer l'utilisateur (aide au passage de la souris sur les options) et de connaître le status de connexion de la plate forme de trading.
+
+![](https://github.com/traderbook/docs/blob/master/images/Statusbar.png)
