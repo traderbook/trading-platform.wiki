@@ -13,4 +13,8 @@ Ce modèle de donnée à besoin de 2 emuns :
 
 * AccountTypeEnum
    * DEMO
- * REAL 
+   * REAL 
+
+* BrokerEnum
+    * BROKER_NAME_1
+    * BROKER_NAME_X
