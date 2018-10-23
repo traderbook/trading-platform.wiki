@@ -10,6 +10,8 @@ Le repository [traderbook/trading-platform](https://github.com/traderbook/tradin
 
 Cette plate-forme se veut être open source sous licence libre GPL CC ZERO, donc vous trouverez toutes les informations (plans, conception, code, guide utilisateur...) et les avancées liées au projet via ce Wiki et ce repository afin de pouvoir réutiliser le programme.
 
+![](https://fr.wikipedia.org/wiki/Licence_Creative_Commons#/media/File:Cc-zero.svg)
+
 ## Par où commencer ?
 
 Ce repository est la documentation officiel du projet et vous trouverez un bon nombre d'informations : 
