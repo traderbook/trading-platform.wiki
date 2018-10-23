@@ -19,6 +19,13 @@ Cet zone est divisée en 3 parties :
 
 Permet à l'utilisateur de d'accéder aux graphiques pour faire des analyses techniques.
 
+![](https://github.com/traderbook/docs/blob/master/images/Graphics.png)
+
+Cet espace permet : 
+* D'accéder à la listes de outils d'aide à l'analyse en trading (indicateurs techniques...)
+* De naviguer entre les différents graphiques
+* De lire les données associé à un graphique
+
 ## Trading analysis
 
 Permet à l'utilisateur d'accéder à la gestion des ordres et des historiques.
