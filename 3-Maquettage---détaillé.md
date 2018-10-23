@@ -1,6 +1,6 @@
 ## Gestion des comptes de trading (cf: Account panel)
 
-Cette fonctionnalité faire référence au zoning Account panel.
+Cette fonctionnalité faire référence au [zoning Account panel](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts).
 
 ### Lister et ajouter des compte de trading
 ![](https://github.com/traderbook/docs/blob/master/images/Account%20list.png)
