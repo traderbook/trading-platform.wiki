@@ -50,3 +50,7 @@ Un utilisateur doit pouvoir :
 * Tester
 
 un algorithme de trading
+
+## Non fonctionnel
+
+* L'application doit pouvoir être traduite à minima en anglais et français.
