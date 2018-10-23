@@ -29,3 +29,12 @@ un ordre
 
 ## Gestion des algorithmes
 
+Un utilisateur doit pouvoir : 
+
+* Lister
+* Créer
+* Modifier
+* Supprimer
+* Tester
+
+un algorithme de trading
