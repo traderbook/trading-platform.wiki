@@ -16,3 +16,7 @@ Quand un utilisateur fait un clique droit sur un compte de trading déjà créé
 * Se connecter au compte de trading
 * Se déconnecter
 * Supprimer le compte de trading (nécessite une confirmation) 
+
+## Formulaire d'authentification 
+
+![](https://github.com/traderbook/docs/blob/master/images/Form%20auth%20account.png)
