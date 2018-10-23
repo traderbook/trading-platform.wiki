@@ -15,4 +15,4 @@ Quand un utilisateur fait un clique droit sur un compte de trading déjà créé
 
 * Se connecter au compte de trading
 * Se déconnecter
-* Supprimer le compte de trading 
+* Supprimer le compte de trading (nécessite une confirmation) 
