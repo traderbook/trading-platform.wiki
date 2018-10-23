@@ -20,3 +20,22 @@ Quand un utilisateur fait un clique droit sur un compte de trading déjà créé
 ## Formulaire d'authentification 
 
 ![](https://github.com/traderbook/docs/blob/master/images/Form%20auth%20account.png)
+
+Le formulaire permet à un utilisateur de créer ou modifier une connexion à un compte de trading. Les informations suivantes doivent être présentes : 
+
+* Le header du formulaire informant de l'objectif (Formulaire de connexion)
+* Le broker (pour le choix du connecteur)
+* Le nom d'utilisateur
+* Le mot de passe
+* Le type de compte (DEMO ou REAL)
+* Un bouton d'envoie
+
+### Cas d'erreurs possibles
+
+Un message d'erreur d'affiche en entête dans le cas suivant : 
+
+* L'utilisateur n'a pas saisie les bons identifiants de connexion
+
+Tous les autres cas d'erreurs seront directement affichés sur le formulaire : 
+
+* Un champs vide
