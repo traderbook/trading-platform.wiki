@@ -32,6 +32,11 @@ Le formulaire permet à un utilisateur de créer ou modifier une connexion à un
 * Le type de compte (DEMO ou REAL)
 * Un bouton d'envoie
 
+### Scénarios
+
+#### Ajout d'un compte
+
+
 ### Cas d'erreurs possibles
 
 Un message d'erreur d'affiche en entête dans le cas suivant : 
