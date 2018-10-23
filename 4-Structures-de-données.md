@@ -18,3 +18,5 @@ Ce modèle de donnée à besoin de 2 emuns :
 * BrokerEnum
     * BROKER_NAME_1
     * BROKER_NAME_X
+
+Dans le cadre de la conception de l'application, BrokerEnum permettra de choisir le connecteur lié à un broker. 
