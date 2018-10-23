@@ -8,3 +8,9 @@ Les informations utiles pour qu'un compte de trading soit connecté sont :
 * Un type de compte (celui peut être un compte de démonstration ou un compte réel)
 
 ![Modèle de données d'un compte de trading](https://github.com/traderbook/docs/blob/master/images/models/Trading%20accounts%20model.png)
+
+Ce modèle de donnée à besoin de 2 emuns : 
+
+* AccountTypeEnum
+ * DEMO
+ * REAL 
