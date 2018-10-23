@@ -34,7 +34,7 @@ Le formulaire permet à un utilisateur de créer ou modifier une connexion à un
 * Le type de compte (DEMO ou REAL)
 * Un bouton d'envoie
 
-Toutes les données du formulaire sont obligatoires
+Toutes les données du formulaire sont obligatoires.
 
 ### Cas d'erreurs possibles
 
