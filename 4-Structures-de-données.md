@@ -2,6 +2,8 @@
 
 Les données devront être stockées sur le poste utilisateur. Les données seront stockées dans le dossier utilisateur sous le nom de dossier suivant : `./traderbook`
 
+Il est préconisé d'utiliser un outil permettant le chiffrage des informations stockées sur le poste.
+
 # Gestions des comptes de trading
 
 Les informations utiles pour qu'un compte de trading soit connecté sont : 
