@@ -7,7 +7,14 @@ Un utilisateur doit pouvoir :
 * Modifier
 * Supprimer
 
-un compte de trading
+un compte de trading.
+
+La plate-forme peut gérer un ou plusieurs compte de trading en parallèle. Un seul compte de trading à la fois peut être connecté. Les informations utiles pour qu'un compte de trading soit connecté sont : 
+
+* Un broker (un connecteur)
+* Un nom d'utilisateur (le login du compte de trading)
+* Un mot de passe (celui associé au login du compte de trading)
+* Un type de compte (celui peut être un compte de démonstration ou un compte réel)
 
 ## Gestion des graphiques
 
