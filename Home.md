@@ -31,9 +31,4 @@ Vous pouvez donc participer de plusieurs manières :
 
 Ce programme est sous licence libre GPL CC ZERO. Vous êtes donc libre de réutiliser la plate forme de trading à votre convenance.
 
-![](https://upload.wikimedia.org/wikipedia/commons/5/52/Cc-zero.svg?style=centerme)
-
-img[src$="centerme"] {
-  display:block;
-  margin: 0 auto;
-}
+![](https://upload.wikimedia.org/wikipedia/commons/5/52/Cc-zero.svg?style=centerme){style="display: block; margin: 0 auto" }
