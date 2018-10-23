@@ -14,7 +14,13 @@ Permet à l'utilisateur de d'accéder aux graphiques pour faire des analyses tec
 
 ## Trading analysis
 
-Permet à l'utilisateur d'accéder à la gestion des ordres et des historiques
+Permet à l'utilisateur d'accéder à la gestion des ordres et des historiques.
+
+![](https://github.com/traderbook/docs/blob/master/images/Trading%20analysis.png)
+
+Cet espace est découpé en plusieurs parties : 
+* Des onglets permettant d'accéder aux différents état des ordres
+* Une zone de tableau qui permet d'accéder aux différents données liées aux ordres
 
 ## Status bar
 
