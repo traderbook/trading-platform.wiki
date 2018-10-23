@@ -10,3 +10,9 @@ Un bouton permet à l'utilisateur d'ouvrir une modal (une nouvelle fenêtre) ave
 ### Accéder au menu contextuel 
 
 ![](https://github.com/traderbook/docs/blob/master/images/Account%20contextual%20menu.png)
+
+Quand un utilisateur fait un clique droit sur un compte de trading déjà créé, il ouvre un menu contextuel. Celui-ci donne 3 possibilités : 
+
+* Se connecter au compte de trading
+* Se déconnecter
+* Supprimer le compte de trading 
