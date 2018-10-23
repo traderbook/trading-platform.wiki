@@ -9,6 +9,8 @@ Un utilisateur peut accéder à  la liste des compte de trading qu'il a créé. 
 
 Un bouton permet à l'utilisateur d'ouvrir une modal (une nouvelle fenêtre) avec un formulaire de création de connexion à un compte de trading.
 
+Le compte de trading connecté est notifié d'une icone.
+
 ### Accéder au menu contextuel 
 
 ![](https://github.com/traderbook/docs/blob/master/images/Account%20contextual%20menu.png)
