@@ -8,7 +8,7 @@ Traderbook  est un nom qui regroupe plusieurs projets d'application de trading d
 
 Le repository [traderbook/trading-platform](https://github.com/traderbook/trading-platform/) héberge le code d'une application permettant de réaliser des opérations de trading sur différents marchés.
 
-Cette plate-forme se veut être open source, donc vous trouverez toutes les informations (plans, conception, code, guide utilisateur...) et les avancées liées au projet via ce Wiki et ce repository.
+Cette plate-forme se veut être open source sous licence libre GPL CC ZERO, donc vous trouverez toutes les informations (plans, conception, code, guide utilisateur...) et les avancées liées au projet via ce Wiki et ce repository afin de pouvoir réutiliser le programme.
 
 ## Par où commencer ?
 
