@@ -20,7 +20,11 @@ Un utilisateur doit pouvoir :
 * Ouvrir
 * Détacher 
 
-un graphique
+un graphique.
+
+Les graphiques sont liés à la gestion des instruments financiers. C'est par le bais d'un instruments qu'il sera possible d'ouvrir un nouveau graphique.
+
+Pour connaître les données liées à la gestion des graphiques, se référer au point suivant : [Structures de données - Gestion des graphiques et instruments](https://github.com/traderbook/trading-platform/wiki/4-Structures-de-donn%C3%A9es#gestion-des-graphiques-et-instrumants)
 
 ## Gestion des ordres
 
