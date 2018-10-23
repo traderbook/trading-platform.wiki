@@ -9,12 +9,9 @@ Un utilisateur doit pouvoir :
 
 un compte de trading.
 
-La plate-forme peut gérer un ou plusieurs compte de trading en parallèle. Un seul compte de trading à la fois peut être connecté. Les informations utiles pour qu'un compte de trading soit connecté sont : 
+La plate-forme peut gérer un ou plusieurs compte de trading en parallèle. Un seul compte de trading à la fois peut être connecté. 
 
-* Un broker (un connecteur)
-* Un nom d'utilisateur (le login du compte de trading)
-* Un mot de passe (celui associé au login du compte de trading)
-* Un type de compte (celui peut être un compte de démonstration ou un compte réel)
+Pour connaître les données d'un compte de trading, se référer au point suivant : [Structure de données - Gestions des comptes de trading](https://github.com/traderbook/trading-platform/wiki/4-Structures-de-donn%C3%A9es#gestions-des-comptes-de-trading)
 
 ## Gestion des graphiques
 
