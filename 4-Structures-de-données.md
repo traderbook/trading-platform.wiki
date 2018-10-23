@@ -12,5 +12,5 @@ Les informations utiles pour qu'un compte de trading soit connecté sont :
 Ce modèle de donnée à besoin de 2 emuns : 
 
 * AccountTypeEnum
- * DEMO
+   * DEMO
  * REAL 
