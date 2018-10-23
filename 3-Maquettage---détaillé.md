@@ -7,6 +7,8 @@ Cette fonctionnalité faire référence au [zoning Account panel](https://github
 
 Un utilisateur peut accéder à  la liste des compte de trading qu'il a créé. S'il n'y a pas de compte de trading, la liste est vide et affiche un message d'information.
 
+Le nom du compte correspond à l'ID qui est fourni par le broker.
+
 Un bouton permet à l'utilisateur d'ouvrir une modal (une nouvelle fenêtre) avec un formulaire de création de connexion à un compte de trading.
 
 Le compte de trading connecté est notifié d'une icone.
