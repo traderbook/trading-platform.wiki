@@ -21,4 +21,4 @@ Ce modèle de donnée à besoin de 2 emuns :
 
 Dans le cadre de la conception de l'application, BrokerEnum permettra de choisir le connecteur lié à un broker. 
 
-## Gestion des graphiques et instrumants
+## Gestion des graphiques et instruments
