@@ -1,3 +1,7 @@
+## Cas d'utilisation général de l'application
+
+![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Gestion%20Trading%20Account%20Use%20Case.png)
+
 ## Gestion des comptes de trading
 
 Un utilisateur doit pouvoir : 
