@@ -2,11 +2,11 @@
 
 ## Main menu
 
-Permet à l'utilisateur d'accéder au différents options et fonctionnalités de l'application
+Permet à l'utilisateur d'accéder aux différents options et fonctionnalités de l'application.
 
 ## Instruments & Accounts
 
-Permet à l'utilisateur de gérer les instruments financiers et comptes de trading
+Permet à l'utilisateur de gérer les instruments financiers et comptes de trading.
 
 ![](https://github.com/traderbook/docs/blob/master/images/Instuments-accounts.png)
 
