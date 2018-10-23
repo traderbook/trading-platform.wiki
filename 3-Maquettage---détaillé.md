@@ -1,4 +1,4 @@
-## Gestion des comptes de trading
+## Gestion des comptes de trading (cf: Account panel)
 
 ### Lister et ajouter des compte de trading
 ![](https://github.com/traderbook/docs/blob/master/images/Account%20list.png)
