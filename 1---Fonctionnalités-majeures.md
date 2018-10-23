@@ -1,3 +1,5 @@
+# Description fonctionnelle
+
 ## Cas d'utilisation général de l'application
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Gestion%20Trading%20Account%20Use%20Case.png)
@@ -51,6 +53,6 @@ Un utilisateur doit pouvoir :
 
 un algorithme de trading
 
-## Non fonctionnel
+# Description non fonctionnelle
 
 * L'application doit pouvoir être traduite à minima en anglais et français.
