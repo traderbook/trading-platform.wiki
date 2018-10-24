@@ -22,7 +22,7 @@ Aucun commit ne peut être effectué sur la branche master.
 
 Il est possible d’effectuer des commits mineur (faute de frappe, mise en forme...) sur la branche develop.
 
-Tous les autres commits sont effectués dans des branches distinctes et associées à une issue.
+Tous les autres commits sont effectués dans des branches distinctes et associées à une issue. Pour merger une branche dans une autre, un pull request doit être demandée.
 
 ## Rédaction d'un commit
 
