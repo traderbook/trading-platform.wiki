@@ -16,6 +16,14 @@ Une issue doit avoir un titre évocateur du sujet qu'il va traiter. Son contenu 
 
 Aucune issue n'est traitée si elle ne fait pas partie d'un projet.
 
+## Gestion des branches
+
+Aucun commit ne peut être effectué sur la branche master. 
+
+Il est possible d’effectuer des commits mineur (faute de frappe, mise en forme...) sur la branche develop.
+
+Tous les autres commits sont effectués dans des branches distinctes et associées à une issue.
+
 ## Rédaction d'un commit
 
 Un commit est systématiquement associer à une issue.
