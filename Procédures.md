@@ -26,6 +26,16 @@ Tous les autres commits sont effectués dans des branches distinctes et associé
 
 ## Rédaction d'un commit
 
+Les commits doivent avoir un titre explicatif puis suivi d'une séparation et d'une description approfondie.
+
+![](https://github.com/traderbook/docs/blob/master/images/procedures/example-commit-log.png)
+
+Ce qui est présenter de la façon suivante dans Github
+
+![](https://github.com/traderbook/docs/blob/master/images/procedures/example-commit.png)
+
+
+
 Un commit est systématiquement associer à une issue.
 
 ## Code et nomenclature
