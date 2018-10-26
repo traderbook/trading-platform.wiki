@@ -42,4 +42,8 @@ Cette classe est une interface utilisable par l'application. Nous y trouverons l
 
 ## La classe `BrokerConnector`
 
-Cette classe qui dont le nom `Broker...` n'est qu'un nom générique qui sera remplacé par le nom du broker. Par exemple `LmaxConnector`
+Cette classe qui dont le nom `Broker...` n'est qu'un nom générique qui sera remplacé par le nom du broker. Par exemple `LmaxConnector`.
+
+Chaque connecteur spécifique devront avoir une propriété `instrumentMap` car les codes permettant d'accéder une une devise ou produit financier peuvent être différent d'un broker à l'autre. Et il faut pouvoir les séletionner de façon générique.
+
+Par exemple pour Lmax Exchange, le nom `EURUSD` devrait pouvoir être associé au code `4001`. 
