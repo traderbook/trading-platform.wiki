@@ -7,3 +7,11 @@ L'application doit être composé en 3 couches pour être souple en terme de dé
 * Une couche applicative (les fonctionnalités de la plate-forme de trading).
 * Une couche connecteur générique qui permettra de faire le lien entre la couche applicative et les connecteurs broker.
 * Une couche connecteur spécifique en fonction des API brokers.
+
+## Les connecteurs spécifiques
+
+Ce sont des class utilisant des API des brokers. Ils permettront la récupération des informations (Instruments, cotations...) et de placer des ordres sur les marchés.
+
+## Le connecteur générique
+
+Cette class est une interface sur laquelle, un contrôleur de l'application pourra se connecter. Il devra posséder la même interface que les connecteurs spécifiques pour être utilisé.
