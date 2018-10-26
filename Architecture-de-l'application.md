@@ -16,4 +16,12 @@ Ce sont des class utilisant des API des brokers. Ils permettront la récupérati
 
 Cette class est une interface sur laquelle, un contrôleur de l'application pourra se connecter. Il devra posséder la même interface que les connecteurs spécifiques pour être utilisé.
 
+## Diagramme de classe du système de connecteur
+
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connector%20diagram%20class.png)
+
+Que ce soit les connecteurs spécifiques ou le connecteur générique, ils devront implémenter une interface `IConnector`.
+
+## Description des méthodes de l'interface
+
+### La méthode `connection(...)`
