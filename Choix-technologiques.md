@@ -14,7 +14,7 @@ Ce Framework est utilisé pour la partie graphique. Il permet de développer des
 
 # Stockage des données
 
-## Jetbrains Xodus [](https://jetbrains.github.io/xodus/)
+## Jetbrains Xodus [https://jetbrains.github.io/xodus/](https://jetbrains.github.io/xodus/)
 
 Ce framework permet le stockage des données dans des fichiers. Il sera utilisé pour stocker les données utilisateur dans le dossiers principal de l'utilisateur.
 
