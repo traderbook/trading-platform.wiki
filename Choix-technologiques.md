@@ -13,3 +13,9 @@ L'intérêt est d'utiliser les bases du langage Java dans le cadre du développe
 Ce Framework est utilisé pour la partie graphique. Il permet de développer des interfaces utilisateurs simplement (par le biais de kotlin) et rapidement.
 
 # Stockage des données
+
+## JetBrains Xodus
+
+Ce framework permet le stockage des données dans des fichiers. Il sera utilisé pour stocker les données utilisateur dans le dossiers principal de l'utilisateur.
+
+Un répertoire sera créer au nom de la plate-forme.
