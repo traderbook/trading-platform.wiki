@@ -25,3 +25,13 @@ Que ce soit les connecteurs spécifiques ou le connecteur générique, ils devro
 ## Description des méthodes de l'interface
 
 ### La méthode `connection(...)`
+
+Cette méthode permet d'initialiser les paramètres de connexion (login, mot de passe...). Cette méthode fait office de constructeur où différents éléments spécifiques au paramétrage d'un connecteur peuvent se faire.
+
+### La méthode `start()`
+
+Cette méthode permet d'initialiser les paramètres afin d'ouvrir une session de connexion vers l'API.
+
+### La méthode `stop()`
+
+Cette méthode à pour objectif de stopper la session ouverte avec l'API.
