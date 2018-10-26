@@ -18,9 +18,15 @@ Ce Framework est utilisé pour la partie graphique. Il permet de développer des
 
 # Stockage des données
 
+## JetBrains Exposed
+
+Ce Framework permettra d'utiliser une base de données SQLite avec l'application. Il sera utiliser pour stocker des données utilisateur et exécuter des requêtes complexe dans le cadre du stockage de données.
+
+[https://github.com/JetBrains/Exposed](https://github.com/JetBrains/Exposed)
+
 ## Jetbrains Xodus
 
-Ce framework permet le stockage des données dans des fichiers. Il sera utilisé pour stocker les données utilisateur dans le dossiers principal de l'utilisateur.
+Ce Framework permet le stockage des données dans des fichiers. Il sera utilisé pour stocker les données utilisateur non sensible dans le dossiers principal de l'utilisateur.
 
 Un répertoire sera créer au nom de la plate-forme.
 
