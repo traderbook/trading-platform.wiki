@@ -22,6 +22,8 @@ Cette couche permet de contrôler les données techniques issues du contrôleur.
 
 Cette couche permet de structurer les données de l'application pour les stocker en base de données.
 
+Les modèles seront créés avec [Exposed](https://github.com/traderbook/trading-platform/wiki/Choix-technologiques#jetbrains-exposed)
+
 ## DB
 
 La base de données qui sera utiliser une base de données type : SQLite.
