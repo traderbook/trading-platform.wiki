@@ -1,3 +1,7 @@
+# Architecture des données
+
+![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Architecture%20application.png)
+
 # Les connecteurs
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connectors%20stacks.png)
