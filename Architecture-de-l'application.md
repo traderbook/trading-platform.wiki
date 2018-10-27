@@ -72,13 +72,12 @@ Cette méthode à pour objectif de stopper la session ouverte avec l'API.
 
 ## Chargement des connecteurs
 
+Les connecteurs doivent pouvoir être chargés de façon dynamique. Un système de plugin doit être mis en place pour charger les connecteurs qui seront développés indépendamment de la plate-forme de trading.
 
+## Caractéristiques d'un connecteur
 
+Chaque connecteur spécifique devra avoir une propriété (ex : `instrumentMap`) permettant d'accéder une devise ou produit financier peuvent être différent d'un broker à l'autre. Et il faut pouvoir les sélectionner de façon générique.
 
-## La classe `BrokerConnector`
+C'est au connecteur de s'adapter à l'application de trading
 
-Cette classe qui dont le nom `Broker...` n'est qu'un nom générique qui sera remplacé par le nom du broker. Par exemple `LmaxConnector`.
-
-Chaque connecteur spécifique devront avoir une propriété `instrumentMap` car les codes permettant d'accéder une une devise ou produit financier peuvent être différent d'un broker à l'autre. Et il faut pouvoir les séletionner de façon générique.
-
-Par exemple pour Lmax Exchange, le nom `EURUSD` devrait pouvoir être associé au code `4001`. 
+Par exemple : Lmax Exchange, le nom `EURUSD` est associé au code `4001`. La plate-forme de trading doit pouvoir sélectionner un instrument par le nom générique. 
