@@ -2,6 +2,28 @@
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Architecture%20application.png)
 
+Nous retrouverons plusieurs couches dans la structure de l'application et de la transmission des données.
+
+## View
+
+Cette couche est la partie utilisateur. Il doit y avoir qu'un contrôle sommaire des données issues des formulaires (Affichage des champs requis...). 
+
+## Controller
+
+Cette couche applicative devra contrôler que les données issues du formulaire sont bien complètes. Cette couche permet aussi de catcher les exceptions techniques et de les transformer en erreur interprétable par un utilisateur.
+
+## Service
+
+Cette couche permet de contrôler les données techniques issues du contrôleur. Cette couche permet aussi de traiter la logique métier de l'application.
+
+## Model
+
+Cette couche permet de structurer les données de l'application pour les stocker en base de données.
+
+## DB
+
+La base de données qui sera utiliser une base de données type : SQLite.
+
 # Les connecteurs
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connectors%20stacks.png)
