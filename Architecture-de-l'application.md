@@ -46,6 +46,24 @@ Ce sont des classe utilisant des API des brokers. Ils permettront la récupérat
 
 Cette classe est une interface sur laquelle, un contrôleur de l'application pourra se connecter. Il devra posséder la même interface que les connecteurs spécifiques pour être utilisé.
 
+# Les connecteurs (deprecated)
+
+![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connectors%20stacks.png)
+
+L'application doit être composé en 3 couches pour être souple en terme de développement et évolution : 
+
+* Une couche applicative (les fonctionnalités de la plate-forme de trading).
+* Une couche connecteur générique qui permettra de faire le lien entre la couche applicative et les connecteurs broker.
+* Une couche connecteur spécifique en fonction des API brokers.
+
+## Les connecteurs spécifiques
+
+Ce sont des classe utilisant des API des brokers. Ils permettront la récupération des informations (Instruments, cotations...) et de placer des ordres sur les marchés.
+
+## Le connecteur générique
+
+Cette classe est une interface sur laquelle, un contrôleur de l'application pourra se connecter. Il devra posséder la même interface que les connecteurs spécifiques pour être utilisé.
+
 ## Diagramme de classe du système de connecteur
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connector%20diagram%20class.png)
