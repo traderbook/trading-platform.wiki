@@ -46,31 +46,17 @@ Ce sont des classe utilisant des API des brokers. Ils permettront la récupérat
 
 Cette classe est une interface sur laquelle, un contrôleur de l'application pourra se connecter. Il devra posséder la même interface que les connecteurs spécifiques pour être utilisé.
 
-# Les connecteurs (deprecated)
+## Structuration des connecteurs
 
-![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connectors%20stacks.png)
-
-L'application doit être composé en 3 couches pour être souple en terme de développement et évolution : 
-
-* Une couche applicative (les fonctionnalités de la plate-forme de trading).
-* Une couche connecteur générique qui permettra de faire le lien entre la couche applicative et les connecteurs broker.
-* Une couche connecteur spécifique en fonction des API brokers.
-
-## Les connecteurs spécifiques
-
-Ce sont des classe utilisant des API des brokers. Ils permettront la récupération des informations (Instruments, cotations...) et de placer des ordres sur les marchés.
-
-## Le connecteur générique
-
-Cette classe est une interface sur laquelle, un contrôleur de l'application pourra se connecter. Il devra posséder la même interface que les connecteurs spécifiques pour être utilisé.
-
-## Diagramme de classe du système de connecteur
+Afin d'être compatible avec l'application les connecteurs doivent avoir une interface commune.
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connector%20diagram%20class.png)
 
-Que ce soit les connecteurs spécifiques ou le connecteur générique, ils devront implémenter une interface `IConnector`.
+Une interface `IConnector` devra être créé avec un certain nombre de méthodes : 
 
-## Description des méthodes de l'interface
+* `connection(...)`
+* `start()`
+* `stop()`
 
 ### La méthode `connection(...)`
 
@@ -84,9 +70,10 @@ Cette méthode permet d'initialiser les paramètres afin d'ouvrir une session de
 
 Cette méthode à pour objectif de stopper la session ouverte avec l'API.
 
-## La classe `Connector`
+## Chargement des connecteurs
 
-Cette classe est une interface utilisable par l'application. Nous y trouverons la propriété `connector` qui permettra de stocker l'instance du connecteur sélectionné par l'utilisateur.
+
+
 
 ## La classe `BrokerConnector`
 
