@@ -6,7 +6,9 @@ Nous retrouverons plusieurs couches dans la structure de l'application et de la 
 
 ## View
 
-Cette couche est la partie utilisateur. Il doit y avoir qu'un contrôle sommaire des données issues des formulaires (Affichage des champs requis...). 
+Cette couche est la partie utilisateur. Il doit y avoir qu'un contrôle sommaire des données issues des formulaires (Affichage des champs requis...).
+
+Le Framework sera basé sur [Tornadofx](https://github.com/traderbook/trading-platform/wiki/Choix-technologiques#tornadofx).
 
 ## Controller
 
