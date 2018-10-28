@@ -1,5 +1,7 @@
 # Architecture projet
 
+![](https://github.com/traderbook/docs/blob/master/images/Architecture%20dossier%20projet.png)
+
 ## Sous-modules git
 
 Le repository [traderbook/trading-plateformes](https://github.com/traderbook/trading-platform) est le repository de base.
