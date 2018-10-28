@@ -10,7 +10,7 @@ Afin que l'application soit le plus flexible possible, il sera nécessaire de cr
 
 La gestion des build seront gérés avec Gralde et le projet pourra être constitué de différents modules.
 
-# Architecture applicatif
+# Architecture applicative
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Architecture%20application.png)
 
