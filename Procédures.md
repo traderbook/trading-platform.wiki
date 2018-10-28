@@ -36,6 +36,6 @@ Ce qui est présenter de la façon suivante dans Github :
 
 
 
-Un commit est systématiquement associer à une issue.
+Un commit est systématiquement associé à une issue.
 
 ## Code et nomenclature
