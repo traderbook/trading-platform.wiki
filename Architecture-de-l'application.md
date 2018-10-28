@@ -8,7 +8,7 @@ Afin que l'application soit le plus flexible possible, il sera nécessaire de cr
 
 ## Gradle
 
-La gestion des build sera géré avec Gralde et le projet pourra être constituer de différents modules.
+La gestion des build seront gérés avec Gralde et le projet pourra être constitué de différents modules.
 
 # Architecture applicatif
 
