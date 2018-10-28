@@ -6,19 +6,19 @@
 
 La racine du projet doit compter 4 dossiers majeurs (qui seront des modules Gradle) : 
 
-### Api
+### Api (nommé de la façon suivante : api)
 
 L'Api permet d'avoir une connexion entre l'application (App) et les différents éléments qui la compose. 
 
-### App
+### App(nommé de la façon suivante : app)
 
 Correspond à l'application en elle même avec toutes les fonctionnalités.
 
-### Connectors
+### Connectors (nommé de la façon suivante : connectors)
 
 Les connecteurs permettent à l'application de se connecter avec un broker. Un connecteur correspond à un broker.
 
-### Plugins (en brouillon
+### Plugins (nommé de la façon suivante : plugins) (en brouillon)
 
 Les plugins sont des fonctionnalités qui peuvent être ajoutées à l'application.
 
