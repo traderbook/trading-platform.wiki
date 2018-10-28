@@ -67,6 +67,14 @@ Les modèles seront créés avec [Exposed](https://github.com/traderbook/trading
 
 La base de données qui sera utiliser une base de données type : SQLite.
 
+## Connector
+
+Au même niveau que le module, il est possible de trouver un élément connector qui permettra la gestion et l'utilisation des connexion avec les brokers.
+
+## Plugin
+
+Au même niveau que le module, il est possible de trouver un élément plugin qui permettra la gestion et l'utilisation des plugins.
+
 # Les connecteurs
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Connectors%20stacks.png)
