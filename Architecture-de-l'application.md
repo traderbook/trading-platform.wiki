@@ -1,6 +1,6 @@
 # Architecture projet
 
-## Submodules git
+## Sous-modules git
 
 Le repository [traderbook/trading-plateformes](https://github.com/traderbook/trading-platform) est le repository de base.
 
