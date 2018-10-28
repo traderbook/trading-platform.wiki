@@ -35,7 +35,7 @@ La base applicative embarquera par défaut quelques sous modules git pour sont b
 
 ## Gradle
 
-La gestion des build seront gérés avec Gralde et le projet pourra être constitué de différents modules.
+La gestion des build seront gérés avec Gralde et le projet sera constitué de différents modules.
 
 # Architecture applicative
 
