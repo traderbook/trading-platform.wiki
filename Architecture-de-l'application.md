@@ -1,22 +1,24 @@
 # Architecture projet
 
+## Structure des dossiers
+
 ![](https://github.com/traderbook/docs/blob/master/images/Architecture%20dossier%20projet.png)
 
 La racine du projet doit compter 4 dossiers majeurs (qui seront des modules Gradle) : 
 
-## Api
+### Api
 
 L'Api permet d'avoir une connexion entre l'application (App) et les différents éléments qui la compose. 
 
-## App
+### App
 
 Correspond à l'application en elle même avec toutes les fonctionnalités.
 
-## Connectors
+### Connectors
 
 Les connecteurs permettent à l'application de se connecter avec un broker. Un connecteur correspond à un broker.
 
-## Plugins (en brouillon
+### Plugins (en brouillon
 
 Les plugins sont des fonctionnalités qui peuvent être ajoutées à l'application.
 
