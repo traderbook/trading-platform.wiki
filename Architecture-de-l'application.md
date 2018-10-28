@@ -26,7 +26,12 @@ Les plugins sont des fonctionnalités qui peuvent être ajoutées à l'applicati
 
 Le repository [traderbook/trading-plateformes](https://github.com/traderbook/trading-platform) est le repository de base.
 
-Afin que l'application soit le plus flexible possible, il sera nécessaire de créer des sous-modules.
+Afin que l'application soit le plus flexible possible, il sera nécessaire de créer des sous-modules git qui seront pour les officiels déposés sur le repository [Traderbook](https://github.com/traderbook).
+
+La base applicative embarquera par défaut quelques sous modules git pour sont bon fonctionnement pour le développement. Notamment pour les modules suivant : 
+
+* Les connecteurs
+* Les plugins
 
 ## Gradle
 
