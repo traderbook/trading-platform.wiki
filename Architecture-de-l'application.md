@@ -1,8 +1,14 @@
 # Architecture projet
 
+## Submodules git
+
 Le repository [traderbook/trading-plateformes](https://github.com/traderbook/trading-platform) est le repository de base.
 
-Afin que l'application soit le plus flexible possible, il sera nécessaire de créer des sous-modules (des submodule git).
+Afin que l'application soit le plus flexible possible, il sera nécessaire de créer des sous-modules.
+
+## Gradle
+
+La gestion des build sera géré avec Gralde et le projet pourra être constituer de différents modules.
 
 # Architecture applicatif
 
