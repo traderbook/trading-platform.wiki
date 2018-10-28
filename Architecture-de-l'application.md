@@ -4,6 +4,8 @@ Le repository [traderbook/trading-plateformes](https://github.com/traderbook/tra
 
 Afin que l'application soit le plus flexible possible, il sera nécessaire de créer des sous-modules (des submodule git).
 
+# Architecture applicatif
+
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Architecture%20application.png)
 
 Nous retrouverons plusieurs couches dans la structure de l'application et de la transmission des données.
