@@ -1,8 +1,8 @@
 # Architecture projet
 
- 
+Le repository [traderbook/trading-plateformes](https://github.com/traderbook/trading-platform) est le repository de base.
 
-# Architecture des données
+Afin que l'application soit le plus flexible possible, il sera nécessaire de créer des sous-modules (des submodule git).
 
 ![](https://github.com/traderbook/docs/blob/master/images/diagrammes/Architecture%20application.png)
 
