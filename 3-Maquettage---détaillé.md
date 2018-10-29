@@ -78,6 +78,8 @@ Lorsque qu'un utilisateur clique sur "ouvrir une position" une nouvelle fenêtre
 
 Il doit pouvoir sélectionner le nombre de lots qu'il souhaite place sur le marché.
 
+Le formulaire doit prendre la place de la liste d'instrument le temps du paramétrage.
+
 #### Position de Stoploss (SL) et TakeProfit (TP)
 
 Au dessus du bouton d'achat (Ask), l'utilisateur peut saisir un TakeProfit ainsi qu'en dessous du bouton de vente (Bid), l'utilisateur peut saisir un Stoploss.
