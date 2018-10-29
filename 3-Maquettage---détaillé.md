@@ -72,6 +72,6 @@ Il doit y avoir les solutions suivantes :
 
 #### Ouvrir une position
 
-Lorsque qu'un utilisateur clique sur "ouvrir une position"... TODO
+Lorsque qu'un utilisateur clique sur "ouvrir une position" une nouvelle fenêtre s'ouvre et propose à l'utilisateur de prendre soit une position sur l'Ask, soit sur le Bid.
 
 #### Fermer un position
