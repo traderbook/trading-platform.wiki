@@ -61,3 +61,5 @@ Un utilisateur peut effectuer une recherche sur un instrument. La liste se rafra
 Si aucune valeur n'est trouvée, un message s'affiche (Aucun instrument) à la place de la liste. 
 
 ### ouvrir et/fermer une position
+
+Un utilisateur doit pouvoir ouvrir ou fermer une position en cliquant droit sur un instrument financier.
