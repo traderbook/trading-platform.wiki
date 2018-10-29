@@ -85,3 +85,7 @@ Au dessus du bouton d'achat (Ask), l'utilisateur peut saisir un TakeProfit ainsi
 #### Fermer un position
 
 En cliquant droit sur un instrument, l'utilisateur ouvre un menu contextuel lui permettant de fermer toutes les positions prises sur le marché.
+
+#### TODO : Faire évoluer l'interface avec un mode avancé
+
+* Permettre que les SL et TP évoluent en fonction du prix
