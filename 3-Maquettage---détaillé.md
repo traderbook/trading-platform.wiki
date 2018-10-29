@@ -1,7 +1,5 @@
 ## Gestion des comptes de trading (cf: [Instruments & Accounts](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts))
 
-Cette fonctionnalité faire référence au [zoning Account panel](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts).
-
 ### Lister et ajouter des compte de trading
 ![](https://github.com/traderbook/docs/blob/master/images/Account%20list.png)
 
@@ -49,3 +47,7 @@ Tous les autres cas d'erreurs seront directement affichés sur le formulaire :
 * Un champs vide
 
 ## Gestion des instruments (cf : [Instruments & Accounts](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts))
+
+### Lister les instruments
+
+![](https://github.com/traderbook/docs/blob/master/images/Instruments%20List.png)
