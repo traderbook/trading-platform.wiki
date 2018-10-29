@@ -66,7 +66,7 @@ Si aucune valeur n'est trouvée, un message s'affiche (Aucun instrument) à la p
 
 ![](https://github.com/traderbook/docs/blob/master/images/Instruments%20List%20(open%20-%20close).png)
 
-Un utilisateur doit pouvoir ouvrir ou fermer une position en cliquant droit sur un instrument financier.
+Un utilisateur doit pouvoir ouvrir ou fermer une position en cliquant droit sur un instrument financier. Cela à pour effet d'afficher un menu contextuel avec l'option de placement d'ordre et de clôture.
 
 Il doit y avoir les solutions suivantes : 
 
@@ -79,3 +79,5 @@ Lorsque qu'un utilisateur clique sur "ouvrir une position" une nouvelle fenêtre
 Il doit pouvoir sélectionner le nombre de lots qu'il souhaite place sur le marché.
 
 #### Fermer un position
+
+En cliquant droit sur un instrument, l'utilisateur ouvre un menu contextuel lui permettant de fermer toutes les positions prises sur le marché.
