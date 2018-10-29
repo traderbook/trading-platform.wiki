@@ -56,6 +56,8 @@ Une fois que l'utilisateur est connecté à un broker, la liste des instruments 
 
 ### Rechercher un instrument
 
+![](https://github.com/traderbook/docs/blob/master/images/Instruments%20List%20(open%20-%20close).png)
+
 Un utilisateur peut effectuer une recherche sur un instrument. La liste se rafraîchi en fonction des informations qui ont été saisies.
 
 Il doit être possible de supprimer la recherche d'un coup avec un bouton pour réinitialiser la liste des instruments.
