@@ -58,6 +58,8 @@ Une fois que l'utilisateur est connecté à un broker, la liste des instruments 
 
 Un utilisateur peut effectuer une recherche sur un instrument. La liste se rafraîchi en fonction des informations qui ont été saisies.
 
+Il doit être possible de supprimer la recherche d'un coup avec un bouton pour réinitialiser la liste des instruments.
+
 Si aucune valeur n'est trouvée, un message s'affiche (Aucun instrument) à la place de la liste. 
 
 ### ouvrir et/fermer une position
