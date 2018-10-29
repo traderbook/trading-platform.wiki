@@ -72,6 +72,10 @@ Il doit y avoir les solutions suivantes :
 
 #### Ouvrir une position
 
+![](https://github.com/traderbook/docs/blob/master/images/Open%20orders.png)
+
 Lorsque qu'un utilisateur clique sur "ouvrir une position" une nouvelle fenêtre s'ouvre et propose à l'utilisateur de prendre soit une position sur l'Ask, soit sur le Bid.
+
+Il doit pouvoir sélectionner le nombre de lots qu'il souhaite place sur le marché.
 
 #### Fermer un position
