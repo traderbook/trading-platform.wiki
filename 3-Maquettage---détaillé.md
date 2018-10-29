@@ -47,3 +47,5 @@ Un message d'erreur d'affiche en entête dans le cas suivant :
 Tous les autres cas d'erreurs seront directement affichés sur le formulaire : 
 
 * Un champs vide
+
+## Gestion des instruments (cf : [Instruments & Accounts](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts))
