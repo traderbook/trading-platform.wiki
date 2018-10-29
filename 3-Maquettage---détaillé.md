@@ -51,3 +51,5 @@ Tous les autres cas d'erreurs seront directement affichés sur le formulaire :
 ### Lister les instruments
 
 ![](https://github.com/traderbook/docs/blob/master/images/Instruments%20List.png)
+
+Une fois que l'utilisateur est connecté à un broker, la liste des instruments que le broker propose sont chargés automatiquement.
