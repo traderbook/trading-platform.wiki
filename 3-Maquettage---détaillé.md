@@ -53,3 +53,11 @@ Tous les autres cas d'erreurs seront directement affichés sur le formulaire :
 ![](https://github.com/traderbook/docs/blob/master/images/Instruments%20List.png)
 
 Une fois que l'utilisateur est connecté à un broker, la liste des instruments que le broker propose sont chargés automatiquement.
+
+### Rechercher un instrument
+
+Un utilisateur peut effectuer une recherche sur un instrument. La liste se rafraîchi en fonction des informations qui ont été saisies.
+
+Si aucune valeur n'est trouvée, un message s'affiche (Aucun instrument) à la place de la liste. 
+
+### ouvrir et/fermer une position
