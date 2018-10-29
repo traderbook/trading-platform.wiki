@@ -72,4 +72,6 @@ Il doit y avoir les solutions suivantes :
 
 #### Ouvrir une position
 
+Lorsque qu'un utilisateur clique sur "ouvrir une position"... TODO
+
 #### Fermer un position
