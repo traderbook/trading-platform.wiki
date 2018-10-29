@@ -1,4 +1,4 @@
-## Gestion des comptes de trading (cf: Account panel)
+## Gestion des comptes de trading (cf: [Instruments & Accounts](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts))
 
 Cette fonctionnalité faire référence au [zoning Account panel](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#instruments--accounts).
 
