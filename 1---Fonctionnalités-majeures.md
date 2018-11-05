@@ -12,6 +12,8 @@ Un utilisateur doit pouvoir :
 * Ajouter
 * Modifier
 * Supprimer
+* Se connecter
+* Se déconnecter
 
 un compte de trading.
 
