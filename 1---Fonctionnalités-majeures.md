@@ -39,7 +39,7 @@ Pour connaître les données liées à la gestion des graphiques, se référer a
 Un utilisateur doit pouvoir : 
 
 * ouvrir
-* fermet
+* fermer
 
 un ordre
 
