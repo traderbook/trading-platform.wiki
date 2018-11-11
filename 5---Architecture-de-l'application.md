@@ -128,6 +128,16 @@ Cette méthode permet de transmettre 2 informations à la classe qui est observa
 * Un message de type Messages enum
 * Un objet non défini dans son type
 
+## Les type de messages envoyés par un connecteur à l'application
+
+Une énumération de message sera créé dans l'API afin que les informations soient transmises du le connecteur vers l'application. Voici les types de messages : 
+
+* `SUCCESS_LOGIN` : Lorsque la connexion est un succès.
+* `LOGOUT_FAILURE` : Lorsque le connecteur n'a pas pu être effectué (cela ne devrait en théorie pas arrivé).
+* `BAD_CREDENTIALS` : Lorsque les identifiants envoyé au connecteurs sont erronés.
+* `INSTRUMENTS_UPDATED` : Lorsque les cotations d'un instrument ou plusieurs instruments ont été mis à jour.
+* `BROKER_MAINTENANCE_MODE` : Il est possible que le broker soit en maintenant.
+
 ## Chargement des connecteurs
 
 Les connecteurs doivent pouvoir être chargés de façon dynamique. Un système de plugin doit être mis en place pour charger les connecteurs qui seront développés indépendamment de la plate-forme de trading.
