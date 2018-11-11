@@ -159,7 +159,7 @@ La liste par défaut devrait être des unités standard tels que : M1, M5, M10, 
 
 TODO : Proposer une option d'unité de temps custom à l'utilisateur (à définir...)
 
-### Trading tools (1)
+### Trading tools (2)
 
 Cette zone permet à l'utilisateur de placer des indicateurs techniques ou des objets sur les graphiques.
 
