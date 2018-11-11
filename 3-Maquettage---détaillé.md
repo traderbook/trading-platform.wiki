@@ -94,4 +94,36 @@ En cliquant droit sur un instrument, l'utilisateur ouvre un menu contextuel lui 
 
 ## Gestion des graphiques  (cf : [Graphics](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#graphics))
 
+La plateforme doit être en mesure de gérer des graphiques. Le plus généralement, les graphiques sont intégrés dans la plateforme, il doit aussi être possible de détacher le graphique ce qui aura pour action de créer une nouvelle fenêtre.
+
 ![](https://github.com/traderbook/docs/blob/master/images/Graphics%20in%20interface.jpg)
+
+### Les onglets
+
+L'utilisateur doit pouvoir naviguer entre les onglets. Chaque onglet permet la fermeture du graphique courant.
+
+Un utilisateur doit pouvoir ordonner les graphiques dans l'ordre qui le souhaite.
+
+### Outils de trading
+
+Les outils de trading est une zone qui est associé à un graphique et permet, entre autre, de placer des ordres, des indicateurs...
+
+### Texte infos marché
+
+La zone "Texte infos marché" permet d'avoir les informations essentiels sur le graphique en cours : 
+
+* Nom
+* Ask
+* Bid
+* Spread
+
+### Zone de graphique
+
+La zone principale est celle du graphique. C'est à cet endroit que l'on retrouvera la représentation graphique des marchés (tendances).
+
+Deux représentations majeures devront être présentes : 
+
+* Chandeliers
+* Bâtons
+
+## Outils de trading
