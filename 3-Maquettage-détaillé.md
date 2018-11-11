@@ -104,9 +104,17 @@ L'utilisateur doit pouvoir naviguer entre les onglets. Chaque onglet permet la f
 
 Un utilisateur doit pouvoir ordonner les graphiques dans l'ordre qui le souhaite.
 
-### Outils de trading
+Un utilisateur doit pouvoir détacher un graphique de l'interface principale
 
-Les outils de trading est une zone qui est associé à un graphique et permet, entre autre, de placer des ordres, des indicateurs...
+### Outils de trading (1)
+
+Les outils de trading est une zone qui est associé à un graphique et permet, entre autres, de placer des ordres sur le produit financier du graphique, mais aussi de pouvoir zoom ainsi que de changer le type de graphique.
+
+### Outils de trading (2)
+
+Les outils de trading de cette zone sont des outils génériques à tous les graphique.
+
+L'utilisateur doit pouvoir ajouter des indicateurs ou des objets en fonction de l'onglet qu'il a choisi.
 
 ### Texte infos marché
 
@@ -116,6 +124,8 @@ La zone "Texte infos marché" permet d'avoir les informations essentiels sur le 
 * Ask
 * Bid
 * Spread
+
+Ces informations évoluent en fonction de l'évolution du dernier prix émit sur le graphique.
 
 ### Zone de graphique
 
