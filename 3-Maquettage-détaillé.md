@@ -149,7 +149,15 @@ Cette zone est directement associée au graphique et doit permettre un accès ra
 
 ![](https://github.com/traderbook/docs/blob/master/images/Trading%20tools%20(1).jpg)
 
-Au centre l'utilisateur doit pouvoir placer des ordres d'achat ou de vente. Ensuite l'utilisateur doit pouvoir zoomer ou dézoomer sur un graphique. 
+Au centre l'utilisateur doit pouvoir placer des ordres d'achat ou de vente. Ensuite l'utilisateur doit pouvoir zoomer ou dézoomer sur un graphique.
+
+L'utilisateur doit pouvoir changer le type de graphique. Un bouton de type toggle permettant d'intervertir entre un diagramme bâton et chandelier doit pouvoir être mis en place.
+
+L'utilisateur doit être en mesure de changer l'unité de temps du graphique. Grâce à cette option, il doit pouvoir analyser les marchés sur différentes unités de temps.
+
+La liste par défaut devrait être des unités standard tels que : M1, M5, M10, M15, H1, H4, D1, W1, M1.
+
+TODO : Proposer une option d'unité de temps custom à l'utilisateur (à définir...)
 
 ### Trading tools (1)
 
