@@ -115,7 +115,18 @@ Cette méthode permet d'initialiser les paramètres afin d'ouvrir une session de
 
 ### La méthode `stop()`
 
+## Interface `IConnectorObserver`
+
 Cette méthode à pour objectif de stopper la session ouverte avec l'API.
+
+Un interface `IConnectorObserver` devra être aussi implémenter du coté application et connecteur. Cette interface devra posséder la méthode suivante : 
+
+* `update(...)`
+
+Cette méthode permet de transmettre 2 informations à la classe qui est observatrice : 
+
+* Un message de type Messages enum
+* Un objet non défini dans son type
 
 ## Chargement des connecteurs
 
@@ -128,3 +139,5 @@ Chaque connecteur spécifique devra avoir une propriété (ex : `instrumentMap`)
 C'est au connecteur de s'adapter à l'application de trading
 
 Par exemple : Lmax Exchange, le nom `EURUSD` est associé au code `4001`. La plate-forme de trading doit pouvoir sélectionner un instrument par le nom générique. 
+
+## 
