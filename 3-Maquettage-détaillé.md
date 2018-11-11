@@ -161,4 +161,16 @@ TODO : Proposer une option d'unité de temps custom à l'utilisateur (à défini
 
 ### Trading tools (1)
 
+Cette zone permet à l'utilisateur de placer des indicateurs techniques ou des objets sur les graphiques.
+
 ![](https://github.com/traderbook/docs/blob/master/images/Trading%20tools%20(2).jpg)
+
+Les indicateurs techniques sont regroupé dans un listes déroulantes. Lorsque celui-ci clique sur un indicateur en particulier, un modal devra s'ouvrir afin de configurer les options de cet indicateur.
+
+TODO : La liste des indicateurs par defaut et les options
+
+Les objets les plus courant tels que trend lines, supports et résistances ou encore retracements de Fibonacci seront directement affichés sur la barre. 
+
+D'autres objets pourront être placer dans un onglets (bouton) avec une liste déroulante.
+
+TODO : Définir le comportement de paramétrage d'un objet.
