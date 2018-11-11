@@ -141,4 +141,16 @@ La zone de graphique doit donner d'autres informations à l'utilisateur :
 * En abscisse : la ligne de temps
 * En ordonnée : le prix 
 
-## Outils de trading
+## Les trading tools
+
+### Trading tools (1)
+
+Cette zone est directement associée au graphique et doit permettre un accès rapide à de fonctionnalités simples.  
+
+![](https://github.com/traderbook/docs/blob/master/images/Trading%20tools%20(1).jpg)
+
+Au centre l'utilisateur doit pouvoir placer des ordres d'achat ou de vente. Ensuite l'utilisateur doit pouvoir zoomer ou dézoomer sur un graphique. 
+
+### Trading tools (1)
+
+![](https://github.com/traderbook/docs/blob/master/images/Trading%20tools%20(2).jpg)
