@@ -126,4 +126,9 @@ Deux représentations majeures devront être présentes :
 * Chandeliers
 * Bâtons
 
+La zone de graphique doit donner d'autres informations à l'utilisateur : 
+
+* En abscisse : la ligne de temps
+* En ordonnée : le prix 
+
 ## Outils de trading
