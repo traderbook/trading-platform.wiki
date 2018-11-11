@@ -91,3 +91,7 @@ En cliquant droit sur un instrument, l'utilisateur ouvre un menu contextuel lui 
 #### TODO : Faire évoluer l'interface avec un mode avancé
 
 * Permettre que les SL et TP évoluent en fonction du prix
+
+## Gestion des graphiques  (cf : [Graphics](https://github.com/traderbook/trading-platform/wiki/2---Maquettage-:-Zoning#graphics))
+
+![](https://github.com/traderbook/docs/blob/master/images/Graphics%20in%20interface.jpg)
